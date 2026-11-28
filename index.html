@@ -266,6 +266,14 @@ body{font-size:18px}
   .follow a{font-size:11px}
   body{font-size:17px}
 }
+/* cover spacing v9 */
+.cover .mast{margin-top:clamp(44px,7vh,84px)}
+.follow{margin-bottom:0}
+.cover .stage{padding-top:clamp(100px,14vh,140px)}
+.cover .pearl{width:clamp(130px,14vw,210px)}
+.cover .halo{width:140%;height:140%;left:-20%;top:-20%}
+.cover .halo.h2{width:160%;height:160%;left:-30%;top:-30%}
+@media(max-width:560px){.cover .mast{margin-top:clamp(64px,20vw,88px)}.cover .stage{padding-top:40px}}
 /* magnet */
 .mag{opacity:0;transform:translateY(40px);transition:opacity 1.3s var(--ease),transform 1.5s var(--ease);transition-delay:var(--d,0s)}
 .mag.in{opacity:1;transform:none}
@@ -289,7 +297,7 @@ body{font-size:18px}
 
 <!-- 01 · Intro -->
 <section class="page cover" id="top">
-  <div class="folio cap mag"><span><b>Elena Lucero</b></span><span>Basel area</span></div>
+  <div class="folio cap mag"><span>Portfolio</span><span>Basel area</span></div>
   <h1 class="mast disp" aria-label="Elena Lucero"><span class="rise"><span>Elena <b>Lucero</b></span></span></h1>
   <div class="issue cap mag" style="--d:.2s"><span>Cybersecurity</span><span>Blue Team</span><span>Aspiring SOC Analyst</span></div>
   <div class="follow mag" style="--d:.3s"><a class="cap" href="https://github.com/elena-lucero" target="_blank" rel="noopener noreferrer">Follow on GitHub ↗</a><a class="cap" href="https://www.linkedin.com/in/elenalucero" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>

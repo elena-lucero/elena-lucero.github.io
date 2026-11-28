@@ -237,6 +237,11 @@ a{color:inherit;text-decoration:none}
 .route div,.route div+div{padding:24px 26px!important;border:0!important;margin-top:0!important;border-radius:28px;background:rgba(255,255,255,.5)}
 .route h3,.route div:first-child h3{font-weight:600}
 @media(max-width:900px){.route{gap:16px}}
+@media(max-width:560px){
+  .folio{gap:16px;font-size:10px}
+  .folio span:last-child{text-align:right}
+  .cover .mast{margin-top:clamp(64px,20vw,88px)}
+}
 /* magnet */
 .mag{opacity:0;transform:translateY(40px);transition:opacity 1.3s var(--ease),transform 1.5s var(--ease);transition-delay:var(--d,0s)}
 .mag.in{opacity:1;transform:none}
@@ -250,7 +255,7 @@ a{color:inherit;text-decoration:none}
   .route{grid-template-columns:1fr}.route div+div{padding-left:0;border-left:0;border-top:1px solid rgba(27,28,30,.18);margin-top:18px}
   .langs{grid-template-columns:repeat(3,1fr)}
 }
-@media(max-width:560px){.folio span:last-child{display:none}.langs{grid-template-columns:repeat(2,1fr)}.back .links{grid-template-columns:1fr}.back .links a+a{border-left:0;border-top:1px solid var(--ink)}.cover .mast{font-size:15vw}.cover .stage{padding-bottom:110px}}
+@media(max-width:560px){.langs{grid-template-columns:repeat(2,1fr)}.back .links{grid-template-columns:1fr}.back .links a+a{border-left:0;border-top:1px solid var(--ink)}.cover .mast{font-size:15vw}.cover .stage{padding-bottom:110px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.mag,.rise>span{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>

@@ -274,6 +274,8 @@ body{font-size:18px}
 .cover .halo{width:140%;height:140%;left:-20%;top:-20%}
 .cover .halo.h2{width:160%;height:160%;left:-30%;top:-30%}
 @media(max-width:560px){.cover .mast{margin-top:clamp(64px,20vw,88px)}.cover .stage{padding-top:40px}}
+@media(max-width:900px){.cover .pearl{margin:72px auto}}
+@media(min-width:901px){.cover .line.r h3,.cover .line.r p{white-space:normal;max-width:none;margin-left:auto}.cover .line.r p{max-width:24ch}.cover .line{min-height:160px;display:flex;flex-direction:column;justify-content:flex-start}}
 /* magnet */
 .mag{opacity:0;transform:translateY(40px);transition:opacity 1.3s var(--ease),transform 1.5s var(--ease);transition-delay:var(--d,0s)}
 .mag.in{opacity:1;transform:none}
@@ -304,7 +306,7 @@ body{font-size:18px}
   <div class="stage">
     <div class="line mag" style="--d:.35s"><span class="cap" style="color:var(--sea)">Method</span><h3>Learning by doing</h3><p>Hands-on practice, step by step.</p></div>
     <div class="pearl mag" style="--d:.25s"><i class="halo"></i><i class="halo h2"></i></div>
-    <div class="line r mag" style="--d:.45s"><span class="cap" style="color:var(--sea)">The path</span><h3>Blue Team → SOC</h3><p>And then, Cloud Security.</p></div>
+    <div class="line r mag" style="--d:.45s"><span class="cap" style="color:var(--sea)">The path</span><h3>SOC&nbsp;Analyst&nbsp;→ Cloud&nbsp;Security</h3><p>From defensive security to cloud protection.</p></div>
   </div>
   <div class="pn cap"><span>Scroll</span><span>↓</span></div>
   <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M-60 34 C 180 8, 420 56, 720 30 S 1260 6, 1500 32" fill="none" stroke="#9A968F" stroke-opacity=".45" stroke-width="1"/></svg>

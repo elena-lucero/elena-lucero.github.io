@@ -292,6 +292,10 @@ body{font-size:18px}
 }
 @media(max-width:560px){.langs{grid-template-columns:repeat(2,1fr)}.back .links{grid-template-columns:1fr}.back .links a+a{border-left:0;border-top:1px solid var(--ink)}.cover .mast{font-size:15vw}.cover .stage{padding-bottom:110px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.mag,.rise>span{opacity:1;transform:none}html{scroll-behavior:auto}}
+/* reveal fix: Field notes & The Path blocks use the same soft rise */
+.toc a.mag{transition:opacity 1.3s var(--ease),transform 1.5s var(--ease),background .8s var(--ease);transition-delay:var(--d,0s),var(--d,0s),0s}
+.route div.mag:not(.in){transform:translateY(40px)}
+@media(prefers-reduced-motion:reduce){.toc a.mag,.route div.mag:not(.in){transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -349,7 +353,7 @@ body{font-size:18px}
   <div class="head"><h2 class="disp"><span class="rise"><span>The <b>path</b></span></span></h2></div>
   <div class="route">
     <div class="mag"><span class="cap">Step 01</span><h3>Blue Team</h3><p>Defend systems: protect, monitor and respond.</p></div>
-    <div class="mag" style="--d:.1s"><span class="cap">Step 02</span><h3>SOC</h3><p>Watch alerts and logs, and find real threats.</p></div>
+    <div class="mag" style="--d:.1s"><span class="cap">Step 02</span><h3>SOC Analyst</h3><p>Monitor alerts, analyse logs and detect threats.</p></div>
     <div class="mag" style="--d:.2s"><span class="cap">Step 03</span><h3>Cloud Security</h3><p>Protect systems and data in the cloud.</p></div>
   </div>
   <span class="cap mag" style="color:var(--mute);margin-bottom:12px">Languages · I can work with people from many places</span>

@@ -330,6 +330,7 @@ html.tt .theme svg{transition:transform .9s var(--ease),opacity .6s var(--ease),
 [data-theme=dark] .pearl{box-shadow:inset -18px -24px 44px rgba(10,12,16,.45),0 40px 70px -36px rgba(111,181,180,.45)}
 [data-theme=dark] .halo{border-color:rgba(238,231,220,.2)}
 @media(max-width:560px){.theme{width:34px;height:34px}}
+@media(max-width:900px){.ctrl{gap:10px}.ctrl .theme,.ctrl .sound{width:38px;height:38px;padding:0;justify-content:center;border-radius:50%;opacity:.85}.ctrl .sound.on{opacity:1}#soundTxt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 
 /* ambient details */
 .aura{position:absolute;inset:-70%;border-radius:50%;pointer-events:none;background:radial-gradient(circle closest-side,transparent 41.5%,rgba(234,226,236,.55) 44%,rgba(191,220,216,.22) 62%,transparent 100%);animation:aura 11s ease-in-out infinite;transition:opacity 1.2s ease-in-out}

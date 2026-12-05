@@ -542,7 +542,7 @@ html.tt .theme svg{transition:transform .9s var(--ease),opacity .6s var(--ease),
       btn.classList.toggle('on',on);btn.setAttribute('aria-pressed',on);txt.textContent=on?'Sound on':'Sound';
     }catch(e){txt.textContent='Sound not available'}
   });
-  document.addEventListener('click',e=>{const a=e.target.closest('a,button');if(!a||a===btn||!on||!ctx)return;try{const t=ctx.currentTime,g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.035,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+.45);g.connect(ctx.destination);[1046.5,1568].forEach((f,i)=>{const o=ctx.createOscillator();o.type='sine';o.frequency.value=f;o.connect(g);o.start(t+i*.05);o.stop(t+.5)})}catch(_){}});
+  document.addEventListener('click',e=>{const a=e.target.closest('a,button,summary');if(!a||a===btn||!on||!ctx)return;try{const t=ctx.currentTime,g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.035,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+.45);g.connect(ctx.destination);[1046.5,1568].forEach((f,i)=>{const o=ctx.createOscillator();o.type='sine';o.frequency.value=f;o.connect(g);o.start(t+i*.05);o.stop(t+.5)})}catch(_){}});
 }
 </script>
 <script>(()=>{const h=document.documentElement,b=document.getElementById('theme'),m=document.querySelector('meta[name=theme-color]');

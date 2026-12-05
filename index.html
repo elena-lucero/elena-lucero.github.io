@@ -353,31 +353,31 @@ html.tt .theme svg{transition:transform .9s var(--ease),opacity .6s var(--ease),
 
 /* certifications & training */
 .certs{margin:clamp(40px,5vw,60px) 0 clamp(100px,11vw,160px)}
-.subh{margin:0 0 clamp(18px,2.4vw,28px);font:100 clamp(38px,4.6vw,68px)/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.subh{margin:0 0 clamp(40px,4.6vw,66px);font:100 clamp(38px,4.6vw,68px)/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;letter-spacing:.02em}
 .subh b{font-weight:600}
 .certs .list{display:grid;gap:clamp(14px,1.8vw,22px)}
 .cert{border-radius:28px;background:rgba(255,255,255,.5);transition:background .8s var(--ease)}
-.cert:hover,.cert.is-open{background:rgba(255,255,255,.72)}
+.cert.is-open{background:rgba(255,255,255,.72)}
 [data-theme=dark] .cert{background:rgba(238,231,220,.05)}
-[data-theme=dark] .cert:hover,[data-theme=dark] .cert.is-open{background:rgba(238,231,220,.08)}
+[data-theme=dark] .cert.is-open{background:rgba(238,231,220,.08)}
 .cert summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;align-items:center;padding:24px 26px}
 .cert summary::-webkit-details-marker{display:none}
 .cert summary:focus-visible{outline:2px solid var(--sea);outline-offset:3px;border-radius:28px}
 .cert .when{grid-column:1;color:var(--sea)}
 .cert h4{grid-column:1;margin:2px 0 0;font:600 clamp(22px,2.3vw,34px)/1.05 "Big Shoulders Display",sans-serif;text-transform:uppercase;letter-spacing:.02em;transition:letter-spacing .9s var(--ease)}
-.cert summary:hover h4{letter-spacing:.05em}
+
 .cert .meta{grid-column:1;color:var(--body2);font-size:17px}
 .cert .tog{grid-row:1/span 3;grid-column:2;width:34px;height:34px;border-radius:50%;border:1px solid rgba(27,28,30,.2);display:grid;place-items:center;transition:transform .9s var(--ease),border-color .5s,color .5s}
 [data-theme=dark] .cert .tog{border-color:rgba(238,231,220,.22)}
 .cert .tog svg{width:16px;height:12px;stroke:currentColor;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.cert summary:hover .tog{border-color:var(--sea);color:var(--sea)}
+
 .cert .tog{border:0!important;width:30px;height:30px}
 .cert .tog svg.rose{width:28px;height:28px;overflow:visible;transition:transform 1.6s var(--ease)}
 .rose .rl{fill:none;stroke:currentColor;stroke-width:.7;stroke-linejoin:round}
 .rose .rd{fill:currentColor;stroke:currentColor;stroke-width:.7;stroke-linejoin:round}
 .rose .rc{fill:var(--paper);stroke:currentColor;stroke-width:.7}
-.cert summary:hover .tog svg.rose{transform:rotate(22.5deg)}
-.cert.is-open .tog svg.rose,.cert.is-open summary:hover .tog svg.rose{transform:rotate(405deg)}
+
+.cert.is-open .tog svg.rose{transform:rotate(405deg)}
 .cert.is-open .tog{color:var(--sea)}
 .cert .panel{height:0;overflow:hidden}
 .cert.is-open .panel{height:auto}
@@ -400,6 +400,7 @@ html.tt .theme svg{transition:transform .9s var(--ease),opacity .6s var(--ease),
 .lb.on img{transform:none}
 .lb .x{position:absolute;top:18px;right:18px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;font-size:20px;cursor:pointer}
 @media(max-width:700px){.cert summary{gap:2px 14px;padding:22px 20px}.cert .inner{grid-template-columns:1fr;padding:6px 20px 24px}}
+@media(hover:hover){.cert:hover{background:rgba(255,255,255,.72)}[data-theme=dark] .cert:hover{background:rgba(238,231,220,.08)}.cert summary:hover h4{letter-spacing:.05em}.cert summary:hover .tog{color:var(--sea)}.cert summary:hover .tog svg.rose{transform:rotate(22.5deg)}.cert.is-open summary:hover .tog svg.rose{transform:rotate(405deg)}}
 /* languages: no line under the title */
 .langs{border-top:0!important;margin-top:0!important}
 .langs .lang{padding-top:4px}

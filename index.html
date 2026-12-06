@@ -507,6 +507,9 @@ html.tt .theme svg{transition:transform .9s var(--ease),opacity .6s var(--ease),
 @media(prefers-reduced-motion:reduce){.shop.is-open .twin,.shop.is-open .row{animation:none}}
 .shop .inner .twin .cap,.shop .inner .wcap .cap{margin-bottom:0!important}
 .shop .twins{align-items:start}
+@media(min-width:901px){.letter blockquote{grid-column:1/span 10}.letter .body{grid-column:1/span 8}.letter .skills{grid-column:1/span 8}}
+.letter blockquote{margin-top:58px!important}
+@media(max-width:900px){.letter blockquote{margin-top:20px!important}}
 /* languages: no line under the title */
 .langs{border-top:0!important;margin-top:0!important}
 .langs .lang{padding-top:4px}
@@ -535,7 +538,6 @@ html.tt .theme svg{transition:transform .9s var(--ease),opacity .6s var(--ease),
 <section class="page letter">
   <div class="folio cap mag"><span><b>About</b></span><span>Elena Lucero</span></div>
   <div class="grid">
-    <div class="kick mag"><span class="n">01</span></div>
     <blockquote><span class="rise"><span>From caring for people</span></span><span class="rise" style="--d:.15s"><span><b>to protecting them online.</b></span></span></blockquote>
     <div class="body mag" style="--d:.25s">
       <p>I'm moving into cybersecurity after a background in care. My current focus is the Blue Team: threat detection, monitoring and incident response. My long-term goal is to specialize in maritime cybersecurity.</p>
@@ -589,7 +591,7 @@ html.tt .theme svg{transition:transform .9s var(--ease),opacity .6s var(--ease),
     <li><details class="cert shop mag" style="--d:.1s">
       <summary><span class="pg">02</span><h3>Home labs</h3><p>Hands-on labs and practical exercises.</p><span class="tog" aria-hidden="true"><svg class="rose" viewBox="0 0 24 24"><path class="rl" d="M12.00 1.00 10.50 10.50 12.00 12.00Z M23.00 12.00 13.50 10.50 12.00 12.00Z M12.00 23.00 13.50 13.50 12.00 12.00Z M1.00 12.00 10.50 13.50 12.00 12.00Z M16.95 7.05 12.07 10.66 12.00 12.00Z M16.95 16.95 13.34 12.07 12.00 12.00Z M7.05 16.95 11.93 13.34 12.00 12.00Z M7.05 7.05 10.66 11.93 12.00 12.00Z"/><path class="rd" d="M12.00 1.00 13.50 10.50 12.00 12.00Z M23.00 12.00 13.50 13.50 12.00 12.00Z M12.00 23.00 10.50 13.50 12.00 12.00Z M1.00 12.00 10.50 10.50 12.00 12.00Z M16.95 7.05 13.34 11.93 12.00 12.00Z M16.95 16.95 12.07 13.34 12.00 12.00Z M7.05 16.95 10.66 12.07 12.00 12.00Z M7.05 7.05 11.93 10.66 12.00 12.00Z"/><circle class="rc" cx="12" cy="12" r="1.3"/></svg></span></summary>
       <div class="panel"><div><div class="inner">
-        <div class="twins"><a class="twin" style="--i:0" href="https://github.com/elena-lucero/cybersecurity-portfolio/blob/main/hands-on-labs/home-labs/metasploitable2.md" target="_blank" rel="noopener noreferrer"><span class="cap">Lab</span><h4>Metasploitable2</h4><p>Isolated practice lab with Kali Linux and Metasploitable2, running in UTM on a host-only network.</p><span class="tags cap">Kali Linux · UTM · Isolated network</span></a><a class="twin" style="--i:1" href="https://github.com/elena-lucero/cybersecurity-portfolio/blob/main/hands-on-labs/home-labs/raspberry-pi-pihole-vpn.md" target="_blank" rel="noopener noreferrer"><span class="cap">Lab</span><h4>Raspberry Pi</h4><p>DNS ad and tracker blocking with Pi-hole, plus a WireGuard VPN.</p><span class="tags cap">Raspberry Pi 5 · Pi-hole · WireGuard</span></a></div>
+        <div class="twins"><a class="twin" style="--i:0" href="https://github.com/elena-lucero/cybersecurity-portfolio/blob/main/hands-on-labs/home-labs/metasploitable2.md" target="_blank" rel="noopener noreferrer"><span class="cap">Lab</span><h4>Metasploitable2</h4><p>Isolated lab in UTM with Kali Linux and Metasploitable2. Service scanning with Nmap, analysis of an unauthenticated bind shell and defensive considerations.</p><span class="tags cap">Kali Linux · Nmap · Netcat</span></a><a class="twin" style="--i:1" href="https://github.com/elena-lucero/cybersecurity-portfolio/blob/main/hands-on-labs/home-labs/raspberry-pi-pihole-vpn.md" target="_blank" rel="noopener noreferrer"><span class="cap">Lab</span><h4>Raspberry Pi</h4><p>Home network lab on a Raspberry Pi 5. Pi-hole DNS filtering for selected devices, a WireGuard VPN, SSH hardening and alerts for unknown devices.</p><span class="tags cap">Raspberry Pi 5 · Pi-hole · WireGuard · UFW</span></a></div>
         <a class="all cap" href="https://github.com/elena-lucero/cybersecurity-portfolio/tree/main/hands-on-labs/home-labs" target="_blank" rel="noopener noreferrer">All home labs on GitHub</a>
       </div></div></div>
     </details></li>
@@ -688,5 +690,12 @@ d.querySelector('summary').addEventListener('click',e=>{e.preventDefault();clear
 })})})()</script>
 <script>(()=>{const lb=document.getElementById('lb'),im=lb.querySelector('img');document.querySelectorAll('.diploma').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');im.src=i.src;im.alt=i.alt;lb.classList.add('on')}));lb.addEventListener('click',()=>lb.classList.remove('on'));addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')})})()</script>
 <script>document.querySelectorAll(".toc a").forEach(a=>{let t=false;a.addEventListener("pointerdown",e=>{t=e.pointerType!=="mouse";if(!t)return;a.classList.remove("glow");void a.offsetWidth;a.classList.add("glow")});a.addEventListener("click",e=>{if(!t)return;e.preventDefault();setTimeout(()=>{const w=window.open(a.href,"_blank");if(w)w.opener=null;else location.href=a.href},450)});a.addEventListener("animationend",e=>{if(e.animationName==="tglow")a.classList.remove("glow")})})</script>
+<script>(()=>{const W=[...document.querySelectorAll("svg.wave")];if(!W.length)return;
+const P=W.map((v,i)=>{const p=v.querySelector("path"),L=p.getTotalLength(),pts=[];for(let k=0;k<=120;k++){const q=p.getPointAtLength(L*k/120);pts.push([q.x,q.y])}return{p,pts,o:i*1.7,on:false}});
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const draw=(w,t)=>{let d="";w.pts.forEach(([x,y],k)=>{const yy=y+6*Math.sin(x*.0042-t*.4+w.o);d+=(k?"L":"M")+x.toFixed(1)+" "+yy.toFixed(2)+" "});w.p.setAttribute("d",d)};
+if(rm||!("IntersectionObserver" in window))return;
+const io=new IntersectionObserver(es=>es.forEach(e=>{P[W.indexOf(e.target)].on=e.isIntersecting}));W.forEach(v=>io.observe(v));
+const t0=performance.now();const loop=n=>{const t=(n-t0)/1000;P.forEach(w=>{if(w.on)draw(w,t)});requestAnimationFrame(loop)};requestAnimationFrame(loop)})()</script>
 </body>
 </html>

@@ -7,6 +7,7 @@
 <meta name="description" content="Elena Lucero · Cybersecurity · Blue Team. SOC Analyst in Training in the Basel area. Hands-on labs, projects and articles.">
 <meta name="theme-color" content="#F6F2EB">
 <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<script>if(navigator.vendor==="Apple Computer, Inc."&&/Safari\//.test(navigator.userAgent)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(navigator.userAgent)){document.documentElement.classList.add("safari-compat")}</script>
 <link rel="canonical" href="https://elena-lucero.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://elena-lucero.github.io/">
@@ -535,6 +536,16 @@ html.tt .theme svg{transition:transform .9s var(--ease),opacity .6s var(--ease),
   .mag.reveal-ready:not(.pearl){will-change:opacity,transform}
   .rise.reveal-ready>span{will-change:opacity,transform}
   html.tt .rise>span{transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform 1.15s cubic-bezier(.22,.61,.36,1)!important}
+}
+/* Safari: lighter 2D text layers, no constant backdrop blur during scroll. */
+.safari-compat .ctrl .sound,.safari-compat .ctrl .theme{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(246,242,235,.95)}
+.safari-compat[data-theme=dark] .ctrl .sound,.safari-compat[data-theme=dark] .ctrl .theme{background:rgba(26,27,29,.95)}
+@media(prefers-reduced-motion:no-preference){
+ .safari-compat .mag:not(.pearl){transition-property:opacity,transform;transition-duration:.85s,1.1s;transition-delay:calc(var(--d,0s)*.65);will-change:auto}
+ .safari-compat .mag:not(.pearl):not(.in){transform:translateY(24px)}
+ .safari-compat .rise>span{transform:translateY(clamp(20px,.65em,65px));will-change:auto}
+ .safari-compat .rise.in>span{transform:none}
+ .safari-compat .mag.reveal-ready:not(.pearl),.safari-compat .rise.reveal-ready>span{will-change:auto}
 }
 </style>
 </head>

@@ -717,12 +717,5 @@ d.querySelector('summary').addEventListener('click',e=>{e.preventDefault();clear
 })})})()</script>
 <script>(()=>{const lb=document.getElementById('lb'),im=lb.querySelector('img');document.querySelectorAll('.diploma').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');im.src=i.src;im.alt=i.alt;lb.classList.add('on')}));lb.addEventListener('click',()=>lb.classList.remove('on'));addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')})})()</script>
 <script>document.querySelectorAll(".toc a").forEach(a=>{let t=false;a.addEventListener("pointerdown",e=>{t=e.pointerType!=="mouse";if(!t)return;a.classList.remove("glow");void a.offsetWidth;a.classList.add("glow")});a.addEventListener("click",e=>{if(!t)return;e.preventDefault();setTimeout(()=>{const w=window.open(a.href,"_blank");if(w)w.opener=null;else location.href=a.href},450)});a.addEventListener("animationend",e=>{if(e.animationName==="tglow")a.classList.remove("glow")})})</script>
-<script>(()=>{const W=[...document.querySelectorAll("svg.wave")];if(!W.length)return;
-const P=W.map((v,i)=>{const p=v.querySelector("path"),L=p.getTotalLength(),pts=[];for(let k=0;k<=120;k++){const q=p.getPointAtLength(L*k/120);pts.push([q.x,q.y])}return{p,pts,o:i*1.7,on:false}});
-const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const draw=(w,t)=>{let d="";w.pts.forEach(([x,y],k)=>{const yy=y+6*Math.sin(x*.0042-t*.4+w.o);d+=(k?"L":"M")+x.toFixed(1)+" "+yy.toFixed(2)+" "});w.p.setAttribute("d",d)};
-if(rm||!("IntersectionObserver" in window))return;
-const io=new IntersectionObserver(es=>es.forEach(e=>{P[W.indexOf(e.target)].on=e.isIntersecting}));W.forEach(v=>io.observe(v));
-const t0=performance.now();const loop=n=>{const t=(n-t0)/1000;P.forEach(w=>{if(w.on)draw(w,t)});requestAnimationFrame(loop)};requestAnimationFrame(loop)})()</script>
 </body>
 </html>

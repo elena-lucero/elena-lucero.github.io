@@ -809,3 +809,4 @@ d.querySelector('summary').addEventListener('click',e=>{e.preventDefault();clear
 <script>document.querySelectorAll(".toc a").forEach(a=>{let t=false;a.addEventListener("pointerdown",e=>{t=e.pointerType!=="mouse";if(!t)return;a.classList.remove("glow");void a.offsetWidth;a.classList.add("glow")});a.addEventListener("click",e=>{if(!t)return;e.preventDefault();setTimeout(()=>{const w=window.open(a.href,"_blank");if(w)w.opener=null;else location.href=a.href},450)});a.addEventListener("animationend",e=>{if(e.animationName==="tglow")a.classList.remove("glow")})})</script>
 </body>
 </html>
+
